@@ -1,12 +1,12 @@
-import useMediaQuery from '@material-ui/core/useMediaQuery';
+import { useHistory } from '../routerCompat';
+import useMediaQuery from '@mui/material/useMediaQuery';
 import React, { useContext, useState } from 'react';
 import { connect, useDispatch } from 'react-redux';
-import IconButton from '@material-ui/core/IconButton';
-import Tooltip from '@material-ui/core/Tooltip';
-import ProfileIcon from '@material-ui/icons/Person';
-import { makeStyles } from '@material-ui/core/styles';
+import IconButton from '@mui/material/IconButton';
+import Tooltip from '@mui/material/Tooltip';
+import ProfileIcon from '@mui/icons-material/Person';
+import { makeStyles } from '@mui/styles';
 import { useConfirm } from 'material-ui-confirm';
-import { useHistory } from 'react-router-dom';
 
 const useStyles = makeStyles((theme) => ({
     toolbarButton: {

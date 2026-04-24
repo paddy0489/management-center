@@ -1,26 +1,25 @@
-import Button from '@material-ui/core/Button';
-import FormControlLabel from '@material-ui/core/FormControlLabel';
-import FormGroup from '@material-ui/core/FormGroup';
-import Grid from '@material-ui/core/Grid';
-import InputAdornment from '@material-ui/core/InputAdornment';
-import Switch from '@material-ui/core/Switch';
-import TextField from '@material-ui/core/TextField';
-import AccountCircle from '@material-ui/icons/AccountCircle';
-import EditIcon from '@material-ui/icons/Edit';
-import SaveIcon from '@material-ui/icons/Save';
+import { Redirect } from '../routerCompat';
+import Button from '@mui/material/Button';
+import FormControlLabel from '@mui/material/FormControlLabel';
+import FormGroup from '@mui/material/FormGroup';
+import Grid from '@mui/material/Grid';
+import InputAdornment from '@mui/material/InputAdornment';
+import Switch from '@mui/material/Switch';
+import TextField from '@mui/material/TextField';
+import AccountCircle from '@mui/icons-material/AccountCircle';
+import EditIcon from '@mui/icons-material/Edit';
+import SaveIcon from '@mui/icons-material/Save';
 import Ajv from 'ajv';
 import ace from 'brace';
 import 'brace/mode/json';
 import 'brace/theme/github';
 import 'brace/theme/monokai';
-import { JsonEditor as Editor } from 'jsoneditor-react';
-import 'jsoneditor-react/es/editor.min.css';
 import { useConfirm } from 'material-ui-confirm';
 import { useSnackbar } from 'notistack';
 import PropTypes from 'prop-types';
 import React, { useContext } from 'react';
 import { connect, useDispatch } from 'react-redux';
-import { Redirect } from 'react-router-dom';
+
 import { updateStream, updateStreams } from '../actions/actions';
 import useLocalStorage from '../helpers/useLocalStorage';
 import { useFormStyles } from '../styles';
@@ -28,6 +27,7 @@ import { WebSocketContext } from '../websockets/WebSocket';
 import ContainerBreadCrumbs from './ContainerBreadCrumbs';
 import ContainerHeader from './ContainerHeader';
 import ContentContainer from './ContentContainer';
+import JsonCodeEditor from './JsonCodeEditor';
 import './jsoneditor-fix.css';
 import { useConfirmCancel } from '../helpers/useConfirmDialog';
 
@@ -309,7 +309,7 @@ const StreamDetail = (props) => {
 						/>
 					</Grid> */}
                 {editMode && (
-                    <Editor
+                    <JsonCodeEditor
                         ace={ace}
                         ajv={ajv}
                         // schema={schema}

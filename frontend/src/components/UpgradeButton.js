@@ -1,8 +1,8 @@
-import Button from '@material-ui/core/Button';
-import { indigo } from '@material-ui/core/colors';
-import { withStyles } from '@material-ui/core/styles';
-import useMediaQuery from '@material-ui/core/useMediaQuery';
-import UpgradeIcon from '@material-ui/icons/NewReleases';
+import Button from '@mui/material/Button';
+import { indigo } from '@mui/material/colors';
+import { withStyles } from '@mui/styles';
+import useMediaQuery from '@mui/material/useMediaQuery';
+import UpgradeIcon from '@mui/icons-material/NewReleases';
 import React, { useState, useEffect } from 'react';
 import { connect } from 'react-redux';
 

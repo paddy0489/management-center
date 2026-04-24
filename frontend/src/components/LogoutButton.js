@@ -1,9 +1,9 @@
 import React, { useContext, useState } from 'react';
 import { connect, useDispatch } from 'react-redux';
-import IconButton from '@material-ui/core/IconButton';
-import Tooltip from '@material-ui/core/Tooltip';
-import LogoutIcon from '@material-ui/icons/ExitToApp';
-import { makeStyles } from '@material-ui/core/styles';
+import IconButton from '@mui/material/IconButton';
+import Tooltip from '@mui/material/Tooltip';
+import LogoutIcon from '@mui/icons-material/ExitToApp';
+import { makeStyles } from '@mui/styles';
 import { useConfirm } from 'material-ui-confirm';
 
 const useStyles = makeStyles((theme) => ({

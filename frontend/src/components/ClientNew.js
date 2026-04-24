@@ -1,16 +1,17 @@
-import FormGroup from '@material-ui/core/FormGroup';
-import IconButton from '@material-ui/core/IconButton';
-import InputAdornment from '@material-ui/core/InputAdornment';
-import TextField from '@material-ui/core/TextField';
-import AccountCircle from '@material-ui/icons/AccountCircle';
-import ClientIDIcon from '@material-ui/icons/Fingerprint';
-import Visibility from '@material-ui/icons/Visibility';
-import VisibilityOff from '@material-ui/icons/VisibilityOff';
-import PasswordIcon from '@material-ui/icons/VpnKey';
+import { useHistory } from '../routerCompat';
+import FormGroup from '@mui/material/FormGroup';
+import IconButton from '@mui/material/IconButton';
+import InputAdornment from '@mui/material/InputAdornment';
+import TextField from '@mui/material/TextField';
+import AccountCircle from '@mui/icons-material/AccountCircle';
+import ClientIDIcon from '@mui/icons-material/Fingerprint';
+import Visibility from '@mui/icons-material/Visibility';
+import VisibilityOff from '@mui/icons-material/VisibilityOff';
+import PasswordIcon from '@mui/icons-material/VpnKey';
 import { useSnackbar } from 'notistack';
 import React, { useContext, useState } from 'react';
 import { connect, useDispatch } from 'react-redux';
-import { useHistory } from 'react-router-dom';
+
 import { updateClients, updateClientsAll } from '../actions/actions';
 import { useFormStyles } from '../styles';
 import { WebSocketContext } from '../websockets/WebSocket';

@@ -1,5 +1,5 @@
 const WebSocket = require('ws');
-const BaseMosquittoProxyClient = require('base-mc-classes').BaseMosquittoProxyClient;
+const BaseMosquittoProxyClient = require('./_BaseMosquittoProxyClient');
 
 module.exports = class NodeMosquittoProxyClient extends BaseMosquittoProxyClient {
     constructor(

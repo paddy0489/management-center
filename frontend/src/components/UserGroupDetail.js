@@ -1,16 +1,17 @@
-import Button from '@material-ui/core/Button';
-import FormGroup from '@material-ui/core/FormGroup';
-import Grid from '@material-ui/core/Grid';
-import InputAdornment from '@material-ui/core/InputAdornment';
-import MenuItem from '@material-ui/core/MenuItem';
-import TextField from '@material-ui/core/TextField';
-import AccountCircle from '@material-ui/icons/AccountCircle';
-import EditIcon from '@material-ui/icons/Edit';
-import SaveIcon from '@material-ui/icons/Save';
+import { Redirect } from '../routerCompat';
+import Button from '@mui/material/Button';
+import FormGroup from '@mui/material/FormGroup';
+import Grid from '@mui/material/Grid';
+import InputAdornment from '@mui/material/InputAdornment';
+import MenuItem from '@mui/material/MenuItem';
+import TextField from '@mui/material/TextField';
+import AccountCircle from '@mui/icons-material/AccountCircle';
+import EditIcon from '@mui/icons-material/Edit';
+import SaveIcon from '@mui/icons-material/Save';
 import { useSnackbar } from 'notistack';
 import React, { useContext } from 'react';
 import { connect, useDispatch } from 'react-redux';
-import { Redirect } from 'react-router-dom';
+
 import { updateUserGroup, updateUserGroups } from '../admin/users/actions/actions';
 import { useFormStyles } from '../styles';
 import { WebSocketContext } from '../websockets/WebSocket';

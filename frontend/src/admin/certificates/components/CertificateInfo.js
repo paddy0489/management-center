@@ -1,5 +1,5 @@
 import React, { useContext, useEffect, useState } from 'react';
-import { CircularProgress, Table, TableBody, TableCell, TableHead, TableRow } from '@material-ui/core';
+import { CircularProgress, Table, TableBody, TableCell, TableHead, TableRow } from '@mui/material';
 import { useSnackbar } from 'notistack';
 import { WebSocketContext } from '../../../websockets/WebSocket';
 import { InfoHint } from './AlertHint';

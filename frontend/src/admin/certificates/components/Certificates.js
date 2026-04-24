@@ -1,13 +1,14 @@
+import { useHistory } from '../../../routerCompat';
 import React, { useContext, useEffect, useState } from 'react';
 import { connect } from 'react-redux';
-import { useHistory } from 'react-router-dom';
-import { Box, Button, Collapse, IconButton, TableCell, TableRow, Tooltip } from '@material-ui/core';
-import { withStyles } from '@material-ui/core/styles';
-import AddIcon from '@material-ui/icons/Add';
-import DeleteIcon from '@material-ui/icons/Delete';
-import UploadIcon from '@material-ui/icons/CloudUploadOutlined';
-import ExpandIcon from '@material-ui/icons/KeyboardArrowDown';
-import CollapseIcon from '@material-ui/icons/KeyboardArrowUp';
+
+import { Box, Button, Collapse, IconButton, TableCell, TableRow, Tooltip } from '@mui/material';
+import { withStyles } from '@mui/styles';
+import AddIcon from '@mui/icons-material/Add';
+import DeleteIcon from '@mui/icons-material/Delete';
+import UploadIcon from '@mui/icons-material/CloudUploadOutlined';
+import ExpandIcon from '@mui/icons-material/KeyboardArrowDown';
+import CollapseIcon from '@mui/icons-material/KeyboardArrowUp';
 import { useConfirm } from 'material-ui-confirm';
 import { useSnackbar } from 'notistack';
 import ContainerBreadCrumbs from '../../../components/ContainerBreadCrumbs';

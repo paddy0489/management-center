@@ -1,8 +1,8 @@
-import { Alert, AlertTitle } from '@material-ui/lab';
+import { Alert, AlertTitle } from '@mui/material';
 import React from 'react';
 import { Link as RouterLink } from 'react-router-dom';
 import Delayed from '../utils/Delayed';
-import { useTheme } from '@material-ui/core/styles';
+import { useTheme } from '@mui/material/styles';
 
 const ConnectedWarning = ({ connected }) => {
     const theme = useTheme();

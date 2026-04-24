@@ -1,8 +1,8 @@
-import CircularProgress from '@material-ui/core/CircularProgress';
-import { useTheme } from '@material-ui/core/styles';
-import Typography from '@material-ui/core/Typography';
-import useMediaQuery from '@material-ui/core/useMediaQuery';
-import { Alert, AlertTitle } from '@material-ui/lab';
+import CircularProgress from '@mui/material/CircularProgress';
+import { useTheme } from '@mui/material/styles';
+import Typography from '@mui/material/Typography';
+import useMediaQuery from '@mui/material/useMediaQuery';
+import { Alert, AlertTitle } from '@mui/material';
 import React from 'react';
 import ConnectedWarning from './ConnectedWarning';
 

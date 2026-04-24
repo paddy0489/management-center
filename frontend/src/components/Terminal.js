@@ -1,4 +1,5 @@
-import { makeStyles, useTheme } from '@material-ui/core/styles';
+import { useTheme } from '@mui/material/styles';
+import { makeStyles } from '@mui/styles';
 import React, { useContext } from 'react';
 import { connect, useDispatch } from 'react-redux';
 import Terminal from 'terminal-in-react';

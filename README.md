@@ -2,6 +2,8 @@
 
 The management center for Eclipse Mosquitto. See the [official documentation](https://docs.cedalo.com/) for additional details.
 
+CI builds are available through GitHub Actions in [.github/workflows/ci.yml](.github/workflows/ci.yml). The repository still contains a Travis configuration for compatibility during migration.
+
 <br/>
 
 ## Run in development mode
@@ -9,7 +11,8 @@ The management center for Eclipse Mosquitto. See the [official documentation](ht
 Either go to [official documentation page](https://docs.cedalo.com/management-center/installation) and follow steps there or clone this repository and then:
 
 - Install `Docker` and `docker-compose`
-- Install `yarn` package manager
+- Install Node.js 24 or newer
+- Use Corepack/Yarn Classic (`corepack enable` and `corepack prepare yarn@1.22.22 --activate`)
 
 - Run the Mosquitto broker:
 

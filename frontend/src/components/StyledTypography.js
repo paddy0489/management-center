@@ -1,15 +1,12 @@
 import React from 'react';
-import Typography from '@material-ui/core/Typography';
-import createStyles from '@material-ui/core/styles/createStyles';
-import makeStyles from '@material-ui/core/styles/makeStyles';
+import Typography from '@mui/material/Typography';
+import { makeStyles } from '@mui/styles';
 
-const useStyles = makeStyles((theme) =>
-    createStyles({
-        disabled: {
-            color: theme.palette.text.disabled,
-        },
-    })
-);
+const useStyles = makeStyles((theme) => ({
+    disabled: {
+        color: theme.palette.text.disabled,
+    },
+}));
 
 // currently only disabled is supported...
 const StyledTypography = ({ disabled, text = '' }) => {

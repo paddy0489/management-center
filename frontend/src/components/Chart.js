@@ -8,14 +8,14 @@ import {
     colors,
     makeStyles,
     useTheme,
-} from '@material-ui/core';
+} from '@mui/material';
 
 import { Doughnut } from 'react-chartjs-2';
-import LaptopMacIcon from '@material-ui/icons/LaptopMac';
-import PhoneIcon from '@material-ui/icons/Phone';
+import LaptopMacIcon from '@mui/icons-material/LaptopMac';
+import PhoneIcon from '@mui/icons-material/Phone';
 import PropTypes from 'prop-types';
 import React from 'react';
-import TabletIcon from '@material-ui/icons/Tablet';
+import TabletIcon from '@mui/icons-material/Tablet';
 import clsx from 'clsx';
 
 const useStyles = makeStyles(() => ({

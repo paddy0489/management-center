@@ -1,12 +1,12 @@
-import Button from '@material-ui/core/Button';
-import DownloadIcon from '@material-ui/icons/GetApp';
-import Grid from '@material-ui/core/Grid';
-import Paper from '@material-ui/core/Paper';
+import Button from '@mui/material/Button';
+import DownloadIcon from '@mui/icons-material/GetApp';
+import Grid from '@mui/material/Grid';
+import Paper from '@mui/material/Paper';
 import React from 'react';
-import Typography from '@material-ui/core/Typography';
-import { amber } from '@material-ui/core/colors';
+import Typography from '@mui/material/Typography';
+import { amber } from '@mui/material/colors';
 import { connect } from 'react-redux';
-import { makeStyles } from '@material-ui/core/styles';
+import { makeStyles } from '@mui/styles';
 
 const useStyles = makeStyles((theme) => ({
     button: {

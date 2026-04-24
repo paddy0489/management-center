@@ -1,12 +1,10 @@
 const path = require('path');
-const low = require('lowdb');
-const FileSync = require('lowdb/adapters/FileSync');
+const SyncJsonStore = require('../utils/SyncJsonStore');
 const { getBaseDirectory } = require('../utils/utils');
 
-const adapter = new FileSync(
+const db = new SyncJsonStore(
     path.join(process.env.CEDALO_MC_DIRECTORY_SETTINGS || getBaseDirectory(__dirname), 'settings.json')
 );
-const db = low(adapter);
 
 module.exports = class SettingsManager {
     constructor(context) {

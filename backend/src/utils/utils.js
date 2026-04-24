@@ -1,7 +1,6 @@
 const path = require('path');
 const { v4: uuidv4 } = require('uuid');
-const low = require('lowdb');
-const FileSync = require('lowdb/adapters/FileSync');
+const SyncJsonStore = require('./SyncJsonStore');
 const crypto = require('crypto');
 const fs = require('fs');
 
@@ -33,10 +32,9 @@ const generateSecureClientId = () => {
     return 'mmc-' + uuidv4();
 };
 
-const adapter = new FileSync(
+const db = new SyncJsonStore(
     path.join(process.env.CEDALO_MC_DIRECTORY_SETTINGS || getBaseDirectory(__dirname), 'db.json')
 );
-const db = low(adapter);
 
 const initId = () => {
     const id = uuidv4();

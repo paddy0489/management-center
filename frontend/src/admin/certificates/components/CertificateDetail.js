@@ -1,10 +1,11 @@
+import { useHistory } from '../../../routerCompat';
 import React, { useContext, useEffect, useRef, useState } from 'react';
-import { useHistory } from 'react-router-dom';
-import { makeStyles } from '@material-ui/core/styles';
-import { Box, Collapse, Grid, IconButton, Table, TableCell, TableRow, TextField } from '@material-ui/core';
-import Close from '@material-ui/icons/Close';
-import CollapseIcon from '@material-ui/icons/KeyboardArrowUp';
-import ExpandIcon from '@material-ui/icons/KeyboardArrowDown';
+
+import { makeStyles } from '@mui/styles';
+import { Box, Collapse, Grid, IconButton, Table, TableCell, TableRow, TextField } from '@mui/material';
+import Close from '@mui/icons-material/Close';
+import CollapseIcon from '@mui/icons-material/KeyboardArrowUp';
+import ExpandIcon from '@mui/icons-material/KeyboardArrowDown';
 import { useSnackbar } from 'notistack';
 import ContainerBreadCrumbs from '../../../components/ContainerBreadCrumbs';
 import SaveCancelButtons from '../../../components/SaveCancelButtons';

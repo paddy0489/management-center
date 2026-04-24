@@ -10,8 +10,8 @@ import {
     Typography,
     colors,
     makeStyles,
-} from '@material-ui/core';
-import InfoOutlined from '@material-ui/icons/InfoOutlined';
+} from '@mui/material';
+import InfoOutlined from '@mui/icons-material/InfoOutlined';
 import PropTypes from 'prop-types';
 import React from 'react';
 import clsx from 'clsx';

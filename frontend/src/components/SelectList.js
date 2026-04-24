@@ -1,24 +1,21 @@
-import Autocomplete from '@material-ui/lab/Autocomplete';
-import TextField from '@material-ui/core/TextField';
-import Checkbox from '@material-ui/core/Checkbox';
-import CheckBoxIcon from '@material-ui/icons/CheckBox';
-import CheckBoxOutlineBlankIcon from '@material-ui/icons/CheckBoxOutlineBlank';
-import Typography from '@material-ui/core/Typography';
+import Autocomplete from '@mui/material/Autocomplete';
+import TextField from '@mui/material/TextField';
+import Checkbox from '@mui/material/Checkbox';
+import CheckBoxIcon from '@mui/icons-material/CheckBox';
+import CheckBoxOutlineBlankIcon from '@mui/icons-material/CheckBoxOutlineBlank';
+import Typography from '@mui/material/Typography';
 import React, { useState } from 'react';
-import createStyles from '@material-ui/core/styles/createStyles';
-import makeStyles from '@material-ui/core/styles/makeStyles';
+import { makeStyles } from '@mui/styles';
 
 const checkedIcon = <CheckBoxIcon fontSize="small" />;
 const icon = <CheckBoxOutlineBlankIcon fontSize="small" />;
 
-const useStyles = makeStyles((theme) =>
-    createStyles({
-        disabled: {
-            color: theme.palette.text.disabled,
-        },
-        tagSizeSmall: {},
-    })
-);
+const useStyles = makeStyles((theme) => ({
+    disabled: {
+        color: theme.palette.text.disabled,
+    },
+    tagSizeSmall: {},
+}));
 export default function SelectList({
     values,
     onChange,

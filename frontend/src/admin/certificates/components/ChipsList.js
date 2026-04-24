@@ -1,6 +1,6 @@
 import React from 'react';
-import TextField from '@material-ui/core/TextField';
-import { Chip, Grid } from '@material-ui/core';
+import TextField from '@mui/material/TextField';
+import { Chip, Grid } from '@mui/material';
 
 const byLabel = (a, b) => {
     if (a.label < b.label) return -1;

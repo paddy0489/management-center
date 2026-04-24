@@ -1,3 +1,4 @@
+import { Redirect, Route, Switch } from './routerCompat';
 import React from 'react';
 import { connect } from 'react-redux';
 import Groups from './components/Groups';
@@ -41,7 +42,6 @@ import Certificates from './admin/certificates/components/Certificates';
 import CertificateDeploy from './admin/certificates/components/CertificateDeploy';
 import CertificateDetail from './admin/certificates/components/CertificateDetail';
 
-import { Switch, Route, Redirect } from 'react-router-dom';
 import DefaultACLAccess from './components/DefaultACLAccess';
 import TestEdit from './components/TestEdit';
 import TestCollections from './components/TestCollections';

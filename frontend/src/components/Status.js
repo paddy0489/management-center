@@ -1,16 +1,17 @@
-import { Box, IconButton, makeStyles, Tooltip } from '@material-ui/core';
-import Button from '@material-ui/core/Button';
-import CircularProgress from '@material-ui/core/CircularProgress';
-import Container from '@material-ui/core/Container';
-import Grid from '@material-ui/core/Grid';
-import InspectClientsIcon from '@material-ui/icons/RecordVoiceOver';
-import DataSentIcon from '@material-ui/icons/RssFeed';
-import InfoIcon from '@material-ui/icons/Info';
-import BrokerIcon from '@material-ui/icons/LeakAdd';
-import ClientIcon from '@material-ui/icons/Person';
-import RestartIcon from '@material-ui/icons/Replay';
-import LicenseIcon from '@material-ui/icons/VerifiedUser';
-import { Alert, AlertTitle } from '@material-ui/lab';
+import { useHistory } from '../routerCompat';
+import { Box, IconButton, makeStyles, Tooltip } from '@mui/material';
+import Button from '@mui/material/Button';
+import CircularProgress from '@mui/material/CircularProgress';
+import Container from '@mui/material/Container';
+import Grid from '@mui/material/Grid';
+import InspectClientsIcon from '@mui/icons-material/RecordVoiceOver';
+import DataSentIcon from '@mui/icons-material/RssFeed';
+import InfoIcon from '@mui/icons-material/Info';
+import BrokerIcon from '@mui/icons-material/LeakAdd';
+import ClientIcon from '@mui/icons-material/Person';
+import RestartIcon from '@mui/icons-material/Replay';
+import LicenseIcon from '@mui/icons-material/VerifiedUser';
+import { Alert, AlertTitle } from '@mui/material';
 import { useConfirm } from 'material-ui-confirm';
 import moment from 'moment';
 import { useSnackbar } from 'notistack';
@@ -24,8 +25,7 @@ import ContainerBreadCrumbs from './ContainerBreadCrumbs';
 import ContainerHeader from './ContainerHeader';
 import ContentContainer from './ContentContainer';
 import Info from './Info';
-import { useTheme } from '@material-ui/core/styles';
-import { useHistory } from 'react-router-dom';
+import { useTheme } from '@mui/material/styles';
 
 const useStyles = makeStyles((theme) => ({
     root: {

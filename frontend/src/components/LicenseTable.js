@@ -1,25 +1,25 @@
-import { green, red } from '@material-ui/core/colors';
+import { green, red } from '@mui/material/colors';
 
-import Card from '@material-ui/core/Card';
-import CardActions from '@material-ui/core/CardActions';
-import CardContent from '@material-ui/core/CardContent';
-import FeatureDisabledIcon from '@material-ui/icons/Cancel';
-import FeatureEnabledIcon from '@material-ui/icons/CheckCircle';
-import Paper from '@material-ui/core/Paper';
-import PremiumVersionIcon from '@material-ui/icons/VerifiedUser';
+import Card from '@mui/material/Card';
+import CardActions from '@mui/material/CardActions';
+import CardContent from '@mui/material/CardContent';
+import FeatureDisabledIcon from '@mui/icons-material/Cancel';
+import FeatureEnabledIcon from '@mui/icons-material/CheckCircle';
+import Paper from '@mui/material/Paper';
+import PremiumVersionIcon from '@mui/icons-material/VerifiedUser';
 import React from 'react';
-import Table from '@material-ui/core/Table';
-import TableBody from '@material-ui/core/TableBody';
-import TableCell from '@material-ui/core/TableCell';
-import TableContainer from '@material-ui/core/TableContainer';
-import TableRow from '@material-ui/core/TableRow';
+import Table from '@mui/material/Table';
+import TableBody from '@mui/material/TableBody';
+import TableCell from '@mui/material/TableCell';
+import TableContainer from '@mui/material/TableContainer';
+import TableRow from '@mui/material/TableRow';
 import { connect } from 'react-redux';
-import { makeStyles } from '@material-ui/core/styles';
+import { makeStyles } from '@mui/styles';
 import moment from 'moment';
 import useFetch from '../helpers/useFetch';
-import { TableHead } from '@material-ui/core';
-import Typography from '@material-ui/core/Typography';
-import { Alert, AlertTitle } from '@material-ui/lab';
+import { TableHead } from '@mui/material';
+import Typography from '@mui/material/Typography';
+import { Alert, AlertTitle } from '@mui/material';
 
 const useStyles = makeStyles((theme) => ({
     tableContainer: {

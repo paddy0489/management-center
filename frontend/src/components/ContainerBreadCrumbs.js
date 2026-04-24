@@ -1,5 +1,5 @@
-import Breadcrumbs from '@material-ui/core/Breadcrumbs';
-import { makeStyles } from '@material-ui/core/styles';
+import Breadcrumbs from '@mui/material/Breadcrumbs';
+import { makeStyles } from '@mui/styles';
 import React from 'react';
 import { Link as RouterLink } from 'react-router-dom';
 

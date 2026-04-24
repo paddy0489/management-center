@@ -1,33 +1,34 @@
 import React, { useContext } from 'react';
-import { amber, green, red } from '@material-ui/core/colors';
+import { amber, green, red } from '@mui/material/colors';
 import { connect, useDispatch } from 'react-redux';
 import { useSnackbar } from 'notistack';
 
-import Breadcrumbs from '@material-ui/core/Breadcrumbs';
-import OpenSourcePluginIcon from '@material-ui/icons/Code';
-import Paper from '@material-ui/core/Paper';
-import PluginDisabledIcon from '@material-ui/icons/Cancel';
-import PluginEnabledIcon from '@material-ui/icons/CheckCircle';
-import PremiumPluginIcon from '@material-ui/icons/Stars';
+import Breadcrumbs from '@mui/material/Breadcrumbs';
+import OpenSourcePluginIcon from '@mui/icons-material/Code';
+import Paper from '@mui/material/Paper';
+import PluginDisabledIcon from '@mui/icons-material/Cancel';
+import PluginEnabledIcon from '@mui/icons-material/CheckCircle';
+import PremiumPluginIcon from '@mui/icons-material/Stars';
 import { Link as RouterLink } from 'react-router-dom';
-import Switch from '@material-ui/core/Switch';
-import Table from '@material-ui/core/Table';
-import TableBody from '@material-ui/core/TableBody';
-import TableCell from '@material-ui/core/TableCell';
-import TableContainer from '@material-ui/core/TableContainer';
-import TableHead from '@material-ui/core/TableHead';
-import TableRow from '@material-ui/core/TableRow';
-import TableFooter from '@material-ui/core/TableFooter';
-import TablePagination from '@material-ui/core/TablePagination';
-import Tooltip from '@material-ui/core/Tooltip';
-import Typography from '@material-ui/core/Typography';
+import Switch from '@mui/material/Switch';
+import Table from '@mui/material/Table';
+import TableBody from '@mui/material/TableBody';
+import TableCell from '@mui/material/TableCell';
+import TableContainer from '@mui/material/TableContainer';
+import TableHead from '@mui/material/TableHead';
+import TableRow from '@mui/material/TableRow';
+import TableFooter from '@mui/material/TableFooter';
+import TablePagination from '@mui/material/TablePagination';
+import Tooltip from '@mui/material/Tooltip';
+import Typography from '@mui/material/Typography';
 import { WebSocketContext } from '../websockets/WebSocket';
-import { makeStyles, useTheme, withStyles } from '@material-ui/core/styles';
+import { useTheme } from '@mui/material/styles';
+import { makeStyles, withStyles } from '@mui/styles';
 import moment from 'moment';
 import { useConfirm } from 'material-ui-confirm';
 import useFetch from '../helpers/useFetch';
-import Checkbox from '@material-ui/core/Checkbox';
-import CircularProgress from '@material-ui/core/CircularProgress';
+import Checkbox from '@mui/material/Checkbox';
+import CircularProgress from '@mui/material/CircularProgress';
 
 const useStyles = makeStyles((theme) => ({
     updateButton: {

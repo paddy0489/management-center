@@ -1,12 +1,13 @@
-import FormGroup from '@material-ui/core/FormGroup';
-import Grid from '@material-ui/core/Grid';
-import InputAdornment from '@material-ui/core/InputAdornment';
-import TextField from '@material-ui/core/TextField';
-import AccountCircle from '@material-ui/icons/AccountCircle';
+import { useHistory } from '../routerCompat';
+import FormGroup from '@mui/material/FormGroup';
+import Grid from '@mui/material/Grid';
+import InputAdornment from '@mui/material/InputAdornment';
+import TextField from '@mui/material/TextField';
+import AccountCircle from '@mui/icons-material/AccountCircle';
 import { useSnackbar } from 'notistack';
 import React, { useContext, useState } from 'react';
 import { connect, useDispatch } from 'react-redux';
-import { useHistory } from 'react-router-dom';
+
 import { updateGroups, updateGroupsAll } from '../actions/actions';
 import { WebSocketContext } from '../websockets/WebSocket';
 import ContainerBox from './ContainerBox';

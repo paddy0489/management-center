@@ -1,22 +1,21 @@
-import Button from '@material-ui/core/Button';
-import FormGroup from '@material-ui/core/FormGroup';
-import Grid from '@material-ui/core/Grid';
-import InputAdornment from '@material-ui/core/InputAdornment';
-import { makeStyles } from '@material-ui/core/styles';
-import TextField from '@material-ui/core/TextField';
-import AccountCircle from '@material-ui/icons/AccountCircle';
-import SaveIcon from '@material-ui/icons/Save';
+import { useHistory } from '../routerCompat';
+import Button from '@mui/material/Button';
+import FormGroup from '@mui/material/FormGroup';
+import Grid from '@mui/material/Grid';
+import InputAdornment from '@mui/material/InputAdornment';
+import { makeStyles } from '@mui/styles';
+import TextField from '@mui/material/TextField';
+import AccountCircle from '@mui/icons-material/AccountCircle';
+import SaveIcon from '@mui/icons-material/Save';
 import Ajv from 'ajv';
 import ace from 'brace';
 import 'brace/mode/json';
 import 'brace/theme/github';
 import 'brace/theme/monokai';
-import { JsonEditor as Editor } from 'jsoneditor-react';
-import 'jsoneditor-react/es/editor.min.css';
 import { useSnackbar } from 'notistack';
 import React, { useContext, useState } from 'react';
 import { connect, useDispatch } from 'react-redux';
-import { useHistory } from 'react-router-dom';
+
 import { updateStreams } from '../actions/actions';
 import useLocalStorage from '../helpers/useLocalStorage';
 import { useFormStyles } from '../styles';
@@ -24,6 +23,7 @@ import { WebSocketContext } from '../websockets/WebSocket';
 import ContainerBreadCrumbs from './ContainerBreadCrumbs';
 import ContainerHeader from './ContainerHeader';
 import ContentContainer from './ContentContainer';
+import JsonCodeEditor from './JsonCodeEditor';
 import './jsoneditor-fix.css';
 import { useConfirmCancel } from '../helpers/useConfirmDialog';
 
@@ -220,7 +220,7 @@ const StreamNew = (props) => {
 							className={classes.textField}
 						/>
 					</Grid> */}
-                <Editor
+                <JsonCodeEditor
                     className={classes.editor}
                     // value={}
                     ace={ace}

@@ -1,3 +1,4 @@
+import { useHistory } from '../../../routerCompat';
 /********************************************************************************
  * Copyright (c) 2022 Cedalo GmbH
  *
@@ -13,7 +14,7 @@
  ********************************************************************************/
 import React, { useContext, useEffect, useRef, useState } from 'react';
 import { connect } from 'react-redux';
-import { useHistory } from 'react-router-dom';
+
 import {
     Checkbox,
     InputBase,
@@ -25,11 +26,11 @@ import {
     TableHead,
     TableRow,
     Typography,
-} from '@material-ui/core';
-import { green, red } from '@material-ui/core/colors';
-import { makeStyles, withStyles } from '@material-ui/core/styles';
-import EnabledIcon from '@material-ui/icons/Check';
-import DisabledIcon from '@material-ui/icons/Cancel';
+} from '@mui/material';
+import { green, red } from '@mui/material/colors';
+import { makeStyles, withStyles } from '@mui/styles';
+import EnabledIcon from '@mui/icons-material/Check';
+import DisabledIcon from '@mui/icons-material/Cancel';
 import { useSnackbar } from 'notistack';
 import ContainerBreadCrumbs from '../../../components/ContainerBreadCrumbs';
 import SaveCancelButtons from '../../../components/SaveCancelButtons';

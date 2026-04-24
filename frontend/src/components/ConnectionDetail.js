@@ -1,6 +1,7 @@
+import { Redirect } from '../routerCompat';
 import React from 'react';
 import { connect } from 'react-redux';
-import { Redirect } from 'react-router-dom';
+
 import ConnectionDetailComponent from './ConnectionDetailComponent';
 import ContainerBox from './ContainerBox';
 import ContainerBreadCrumbs from './ContainerBreadCrumbs';

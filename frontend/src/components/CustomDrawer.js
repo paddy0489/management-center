@@ -1,44 +1,46 @@
-import Paper from '@material-ui/core/Paper';
-import Box from '@material-ui/core/Box';
+import { withRouter } from '../routerCompat';
+import Paper from '@mui/material/Paper';
+import Box from '@mui/material/Box';
 import React, { useEffect, useState } from 'react';
 import { connect } from 'react-redux';
 import clsx from 'clsx';
-import List from '@material-ui/core/List';
-import Divider from '@material-ui/core/Divider';
-import ListSubheader from '@material-ui/core/ListSubheader';
-import Drawer from '@material-ui/core/Drawer';
-import Tooltip from '@material-ui/core/Tooltip';
-import IconButton from '@material-ui/core/IconButton';
-import ChevronLeftIcon from '@material-ui/icons/ChevronLeft';
-import ChevronRightIcon from '@material-ui/icons/ChevronRight';
-import InfoIcon from '@material-ui/icons/Info';
-import { makeStyles, useTheme, withStyles } from '@material-ui/core/styles';
-import MenuItem from '@material-ui/core/MenuItem';
-import { withRouter, BrowserRouter as Router, Switch, Route, Link as RouterLink, Redirect } from 'react-router-dom';
-import PluginsIcon from '@material-ui/icons/Power';
-import TerminalIcon from '@material-ui/icons/Computer';
-import ConnectionsIcon from '@material-ui/icons/SettingsInputComponent';
-import TopicTreeIcon from '@material-ui/icons/AccountTree';
-import ListItemIcon from '@material-ui/core/ListItemIcon';
-import ListItemText from '@material-ui/core/ListItemText';
-import GroupIcon from '@material-ui/icons/Group';
-import PersonIcon from '@material-ui/icons/Person';
-import RoleIcon from '@material-ui/icons/Policy';
-import UsersIcon from '@material-ui/icons/People';
-import MoreIcon from '@material-ui/icons/MoreHoriz';
-import ClusterIcon from '@material-ui/icons/Storage';
-import InspectClientsIcon from '@material-ui/icons/RecordVoiceOver';
-import HomeIcon from '@material-ui/icons/Home';
-import SettingsIcon from '@material-ui/icons/Settings';
-import StreamsheetsIcon from '@material-ui/icons/TableChart';
-import StreamsIcon from '@material-ui/icons/Timeline';
-import SecurityIcon from '@material-ui/icons/Security';
-import UserGroupsIcon from '@material-ui/icons/PeopleOutline';
-import CertificateIcon from '@material-ui/icons/VerifiedUserOutlined'; // GppGoodOutlined';
+import List from '@mui/material/List';
+import Divider from '@mui/material/Divider';
+import ListSubheader from '@mui/material/ListSubheader';
+import Drawer from '@mui/material/Drawer';
+import Tooltip from '@mui/material/Tooltip';
+import IconButton from '@mui/material/IconButton';
+import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
+import ChevronRightIcon from '@mui/icons-material/ChevronRight';
+import InfoIcon from '@mui/icons-material/Info';
+import { useTheme } from '@mui/material/styles';
+import { makeStyles, withStyles } from '@mui/styles';
+import MenuItem from '@mui/material/MenuItem';
+import { Link as RouterLink, useLocation } from 'react-router-dom';
+import PluginsIcon from '@mui/icons-material/Power';
+import TerminalIcon from '@mui/icons-material/Computer';
+import ConnectionsIcon from '@mui/icons-material/SettingsInputComponent';
+import TopicTreeIcon from '@mui/icons-material/AccountTree';
+import ListItemIcon from '@mui/material/ListItemIcon';
+import ListItemText from '@mui/material/ListItemText';
+import GroupIcon from '@mui/icons-material/Group';
+import PersonIcon from '@mui/icons-material/Person';
+import RoleIcon from '@mui/icons-material/Policy';
+import UsersIcon from '@mui/icons-material/People';
+import MoreIcon from '@mui/icons-material/MoreHoriz';
+import ClusterIcon from '@mui/icons-material/Storage';
+import InspectClientsIcon from '@mui/icons-material/RecordVoiceOver';
+import HomeIcon from '@mui/icons-material/Home';
+import SettingsIcon from '@mui/icons-material/Settings';
+import StreamsheetsIcon from '@mui/icons-material/TableChart';
+import StreamsIcon from '@mui/icons-material/Timeline';
+import SecurityIcon from '@mui/icons-material/Security';
+import UserGroupsIcon from '@mui/icons-material/PeopleOutline';
+import CertificateIcon from '@mui/icons-material/VerifiedUserOutlined'; // GppGoodOutlined';
 import { atLeastAdmin, atLeastEditor, atLeastViewer } from '../utils/accessUtils/access';
 import { isAdminOpen } from '../utils/utils';
-import AddIcon from '@material-ui/icons/Add';
-import Badge from '@material-ui/core/Badge';
+import AddIcon from '@mui/icons-material/Add';
+import Badge from '@mui/material/Badge';
 
 const RedBadge = withStyles((theme) => ({
     dot: {
@@ -49,6 +51,7 @@ const RedBadge = withStyles((theme) => ({
 const drawerWidth = 240;
 
 function ListItemLink(props) {
+    const location = useLocation();
     const theme = useTheme();
     const { id, icon, primary, to = null, classes } = props;
 
@@ -174,6 +177,7 @@ const CustomDrawer = ({
     setShowFilter,
     backendParameters,
 }) => {
+    const location = useLocation();
     const classes = useStyles();
     const theme = useTheme();
     const [adminOpen, setAdminOpen] = useState(false);

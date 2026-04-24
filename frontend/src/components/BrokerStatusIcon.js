@@ -1,17 +1,17 @@
 import React from 'react';
-import { green, red } from '@material-ui/core/colors';
-import ConnectedIcon from '@material-ui/icons/CheckCircle';
-import DisconnectedIcon from '@material-ui/icons/Cancel';
-import IconButton from '@material-ui/core/IconButton';
-import Table from '@material-ui/core/Table';
-import TableBody from '@material-ui/core/TableBody';
-import TableCell from '@material-ui/core/TableCell';
-import TableContainer from '@material-ui/core/TableContainer';
-import TableHead from '@material-ui/core/TableHead';
-import TableRow from '@material-ui/core/TableRow';
-import Typography from '@material-ui/core/Typography';
-import Paper from '@material-ui/core/Paper';
-import Popover from '@material-ui/core/Popover';
+import { green, red } from '@mui/material/colors';
+import ConnectedIcon from '@mui/icons-material/CheckCircle';
+import DisconnectedIcon from '@mui/icons-material/Cancel';
+import IconButton from '@mui/material/IconButton';
+import Table from '@mui/material/Table';
+import TableBody from '@mui/material/TableBody';
+import TableCell from '@mui/material/TableCell';
+import TableContainer from '@mui/material/TableContainer';
+import TableHead from '@mui/material/TableHead';
+import TableRow from '@mui/material/TableRow';
+import Typography from '@mui/material/Typography';
+import Paper from '@mui/material/Paper';
+import Popover from '@mui/material/Popover';
 import { connect } from 'react-redux';
 
 const createStatusIcon = (status) =>

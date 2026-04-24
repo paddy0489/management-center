@@ -1,23 +1,25 @@
-import { green, red } from '@material-ui/core/colors';
-import DisconnectedIcon from '@material-ui/icons/Cancel';
-import ConnectedIcon from '@material-ui/icons/CheckCircle';
+
+import { green, red } from '@mui/material/colors';
+import DisconnectedIcon from '@mui/icons-material/Cancel';
+import ConnectedIcon from '@mui/icons-material/CheckCircle';
 import React, { useContext } from 'react';
 import { connect } from 'react-redux';
 import { useDispatch } from 'react-redux';
-import { makeStyles, useTheme, withStyles } from '@material-ui/core/styles';
-import InputLabel from '@material-ui/core/InputLabel';
-import MenuItem from '@material-ui/core/MenuItem';
-import Typography from '@material-ui/core/Typography';
-import FormControl from '@material-ui/core/FormControl';
-import Select from '@material-ui/core/Select';
-import InputBase from '@material-ui/core/InputBase';
+import { useTheme } from '@mui/material/styles';
+import { makeStyles, withStyles } from '@mui/styles';
+import InputLabel from '@mui/material/InputLabel';
+import MenuItem from '@mui/material/MenuItem';
+import Typography from '@mui/material/Typography';
+import FormControl from '@mui/material/FormControl';
+import Select from '@mui/material/Select';
+import InputBase from '@mui/material/InputBase';
 import { WebSocketContext } from '../websockets/WebSocket';
-import { BrowserRouter as Router, Route, Switch, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Route, useLocation } from 'react-router-dom';
 import { handleConnectionChange } from '../utils/connectionUtils/connections';
 import { showConnections } from '../utils/utils';
-import ClusterIcon from '@material-ui/icons/People';
-import LeaderIcon from '@material-ui/icons/Person';
-import Tooltip from '@material-ui/core/Tooltip';
+import ClusterIcon from '@mui/icons-material/People';
+import LeaderIcon from '@mui/icons-material/Person';
+import Tooltip from '@mui/material/Tooltip';
 import { toClusterConnectionEntries } from '../admin/clusters/utils';
 
 const CustomInput = withStyles((theme) => ({

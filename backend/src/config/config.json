@@ -1,0 +1,7 @@
+{
+    "loadMode": {
+        "explicitPluginLoad": false
+    },
+    "softMode": true,
+    "plugins": []
+}

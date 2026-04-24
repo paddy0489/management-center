@@ -1,10 +1,10 @@
-import { Tooltip } from '@material-ui/core';
-import Button from '@material-ui/core/Button';
-import { indigo } from '@material-ui/core/colors';
-import IconButton from '@material-ui/core/IconButton';
-import { withStyles } from '@material-ui/core/styles';
-import useMediaQuery from '@material-ui/core/useMediaQuery';
-import FeedbackIcon from '@material-ui/icons/Feedback';
+import { Tooltip } from '@mui/material';
+import Button from '@mui/material/Button';
+import { indigo } from '@mui/material/colors';
+import IconButton from '@mui/material/IconButton';
+import { withStyles } from '@mui/styles';
+import useMediaQuery from '@mui/material/useMediaQuery';
+import FeedbackIcon from '@mui/icons-material/Feedback';
 import React, { useState, useEffect } from 'react';
 import { connect } from 'react-redux';
 

@@ -1,4 +1,5 @@
-import FormGroup from '@material-ui/core/FormGroup';
+import { useHistory } from '../../../routerCompat';
+import FormGroup from '@mui/material/FormGroup';
 import React, { useContext, useState } from 'react';
 import { connect, useDispatch } from 'react-redux';
 import ContainerBox from '../../../components/ContainerBox';
@@ -7,19 +8,19 @@ import ContainerHeader from '../../../components/ContainerHeader';
 import ContentContainer from '../../../components/ContentContainer';
 import { updateClusters, updateClusterDetails } from '../actions/actions';
 import { useSnackbar } from 'notistack';
-import { Alert, AlertTitle } from '@material-ui/lab';
-import ClusterIcon from '@material-ui/icons/Storage';
-import Grid from '@material-ui/core/Grid';
-import InputAdornment from '@material-ui/core/InputAdornment';
-import MenuItem from '@material-ui/core/MenuItem';
-import TextField from '@material-ui/core/TextField';
+import { Alert, AlertTitle } from '@mui/material';
+import ClusterIcon from '@mui/icons-material/Storage';
+import Grid from '@mui/material/Grid';
+import InputAdornment from '@mui/material/InputAdornment';
+import MenuItem from '@mui/material/MenuItem';
+import TextField from '@mui/material/TextField';
 import { WebSocketContext } from '../../../websockets/WebSocket';
-import { useHistory } from 'react-router-dom';
+
 import SaveCancelButtons from '../../../components/SaveCancelButtons';
 import SelectNodeComponent from './SelectNodeComponent';
-import Card from '@material-ui/core/Card';
-import CardHeader from '@material-ui/core/CardHeader';
-import CardContent from '@material-ui/core/CardContent';
+import Card from '@mui/material/Card';
+import CardHeader from '@mui/material/CardHeader';
+import CardContent from '@mui/material/CardContent';
 import { defaultNodeAddress, defaultNodeBroker, getSyncModes, generateClusterDetails } from './clusterutils';
 import {
     getNodeIdsUniqueValidator,

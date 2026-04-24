@@ -1,4 +1,4 @@
-import { red } from '@material-ui/core/colors';
+import { red } from '@mui/material/colors';
 
 // A custom theme for this app
 
@@ -7,6 +7,8 @@ export default function getTheme(style) {
         case 'light':
             return {
                 palette: {
+                    mode: 'light',
+                    type: 'light',
                     primary: {
                         main: '#FD602E',
                     },
@@ -80,6 +82,7 @@ export default function getTheme(style) {
         case 'dark':
             return {
                 palette: {
+                    mode: 'dark',
                     type: 'dark',
                     primary: {
                         main: '#FD602E',

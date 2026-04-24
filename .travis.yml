@@ -2,7 +2,7 @@ jobs:
     include:
         - language: node_js
           node_js:
-              - 14
+              - 24
           services:
               - docker
           cache:

@@ -1,12 +1,13 @@
-import FormGroup from '@material-ui/core/FormGroup';
-import InputAdornment from '@material-ui/core/InputAdornment';
-import MenuItem from '@material-ui/core/MenuItem';
-import TextField from '@material-ui/core/TextField';
-import UsersIcon from '@material-ui/icons/People';
+import { useHistory } from '../routerCompat';
+import FormGroup from '@mui/material/FormGroup';
+import InputAdornment from '@mui/material/InputAdornment';
+import MenuItem from '@mui/material/MenuItem';
+import TextField from '@mui/material/TextField';
+import UsersIcon from '@mui/icons-material/People';
 import { useSnackbar } from 'notistack';
 import React, { useContext, useState } from 'react';
 import { connect, useDispatch } from 'react-redux';
-import { useHistory } from 'react-router-dom';
+
 import { updateUserGroups } from '../admin/users/actions/actions';
 import { useConfirmCancel } from '../helpers/useConfirmDialog';
 import { useFormStyles } from '../styles';

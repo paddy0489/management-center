@@ -1,18 +1,20 @@
-import AppBar from '@material-ui/core/AppBar';
-import Box from '@material-ui/core/Box';
-import CssBaseline from '@material-ui/core/CssBaseline';
-import IconButton from '@material-ui/core/IconButton';
-import { createTheme, makeStyles, ThemeProvider } from '@material-ui/core/styles';
-import Toolbar from '@material-ui/core/Toolbar';
-import Typography from '@material-ui/core/Typography';
-import MenuIcon from '@material-ui/icons/Menu';
+import { Route, Switch, useHistory } from './routerCompat';
+import AppBar from '@mui/material/AppBar';
+import Box from '@mui/material/Box';
+import CssBaseline from '@mui/material/CssBaseline';
+import IconButton from '@mui/material/IconButton';
+import { createTheme, ThemeProvider } from '@mui/material/styles';
+import { makeStyles } from '@mui/styles';
+import Toolbar from '@mui/material/Toolbar';
+import Typography from '@mui/material/Typography';
+import MenuIcon from '@mui/icons-material/Menu';
 import { components, TourProvider, useTour } from '@reactour/tour';
 import clsx from 'clsx';
 import { ConfirmProvider } from 'material-ui-confirm';
 import { SnackbarProvider } from 'notistack';
 import React, { useState } from 'react';
 import { Provider } from 'react-redux';
-import { BrowserRouter as Router, Route, Switch, useHistory } from 'react-router-dom';
+import { BrowserRouter as Router } from 'react-router-dom';
 import AppRoutes from './AppRoutes';
 import apptour from './tutorial/apptour';
 import BrokerSelect from './components/BrokerSelect';
@@ -166,6 +168,20 @@ function Tour(props) {
     );
 }
 
+function TourOpenBridge({ onReady }) {
+    const { setIsOpen } = useTour();
+
+    React.useEffect(() => {
+        if (!onReady) {
+            return;
+        }
+
+        onReady(() => setIsOpen(true));
+    }, [onReady, setIsOpen]);
+
+    return null;
+}
+
 export default function (props) {
     const classes = useStyles();
     const [open, setOpen] = React.useState(false);
@@ -177,6 +193,7 @@ export default function (props) {
     const [title, setTitle] = useState('Mosquitto Management Center');
     const [logo, setLogo] = useState('');
     const [appliedTheme, setAppliedTheme] = useState(createTheme(getTheme(darkMode === 'true' ? 'dark' : 'light')));
+    const [openTourFn, setOpenTourFn] = useState(null);
 
     React.useEffect(() => {
         const dark = darkMode === 'true';
@@ -274,7 +291,9 @@ export default function (props) {
         typeof responseConfig?.hideProfileButton === 'boolean' ? responseConfig?.hideProfileButton : false;
 
     const handleStartTour = () => {
-        setIsOpen(true);
+        if (openTourFn) {
+            openTourFn();
+        }
     };
 
     const handleDrawerOpen = () => {
@@ -292,6 +311,7 @@ export default function (props) {
                     <CssBaseline />
                     <Router basename={process.env.PUBLIC_URL}>
                         <Tour>
+                            <TourOpenBridge onReady={setOpenTourFn} />
                             <Provider store={store}>
                                 <WebSocketProvider>
                                     <Box data-tour="application" className={classes.root}>

@@ -1,6 +1,5 @@
 const path = require('path');
-const low = require('lowdb');
-const FileSync = require('lowdb/adapters/FileSync');
+const SyncJsonStore = require('../utils/SyncJsonStore');
 const { removeCircular, stringToBool } = require('../utils/utils');
 const { isObject } = require('util');
 const { URL } = require('url');
@@ -19,8 +18,7 @@ const configFile =
     process.env.CEDALO_MC_PROXY_CONFIG ||
     path.join(process.env.CEDALO_MC_PROXY_CONFIG_DIR || getBaseDirectory(__dirname), 'config.json');
 
-const adapter = new FileSync(configFile);
-const db = low(adapter);
+const db = new SyncJsonStore(configFile);
 
 const mapStringToMap = (string, converter = (x) => x) => {
     const map = new Map();

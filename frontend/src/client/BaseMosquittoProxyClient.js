@@ -1,6 +1,3 @@
-const BaseMosquittoProxyClient = require('base-mc-classes').BaseMosquittoProxyClient;
-// const { BaseMosquittoProxyClient } = require('../../base/main');
-
-console.log('BaseMosquittoProxyClient:', BaseMosquittoProxyClient);
+const BaseMosquittoProxyClient = require('./_BaseMosquittoProxyClient');
 
 export default BaseMosquittoProxyClient;

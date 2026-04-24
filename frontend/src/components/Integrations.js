@@ -1,21 +1,21 @@
-import Button from '@material-ui/core/Button';
-import Grid from '@material-ui/core/Grid';
-import { makeStyles, withStyles } from '@material-ui/core/styles';
-import Typography from '@material-ui/core/Typography';
+import Button from '@mui/material/Button';
+import Grid from '@mui/material/Grid';
+import { makeStyles, withStyles } from '@mui/styles';
+import Typography from '@mui/material/Typography';
 import React, { useEffect } from 'react';
 import { connect } from 'react-redux';
 import ContainerBreadCrumbs from './ContainerBreadCrumbs';
 import ContainerHeader from './ContainerHeader';
 import ContentContainer from './ContentContainer';
-import Card from '@material-ui/core/Card';
-import CardActionArea from '@material-ui/core/CardActionArea';
-import CardActions from '@material-ui/core/CardActions';
-import CardContent from '@material-ui/core/CardContent';
-import CardMedia from '@material-ui/core/CardMedia';
-import Link from '@material-ui/core/Link';
-import AddIcon from '@material-ui/icons/Add';
-import Badge from '@material-ui/core/Badge';
-import Box from '@material-ui/core/Box';
+import Card from '@mui/material/Card';
+import CardActionArea from '@mui/material/CardActionArea';
+import CardActions from '@mui/material/CardActions';
+import CardContent from '@mui/material/CardContent';
+import CardMedia from '@mui/material/CardMedia';
+import Link from '@mui/material/Link';
+import AddIcon from '@mui/icons-material/Add';
+import Badge from '@mui/material/Badge';
+import Box from '@mui/material/Box';
 
 const RedBadge = withStyles((theme) => ({
     dot: {

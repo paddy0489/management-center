@@ -65,7 +65,9 @@ const version = require('./src/utils/version');
 const CEDALO_MC_PROXY_BASE_PATH = process.env.CEDALO_MC_PROXY_BASE_PATH || '';
 const LOGIN_ENDPOINT = `${CEDALO_MC_PROXY_BASE_PATH || ''}/login`;
 const CEDALO_MC_DEVELOPMENT_MODE = utilityFunctions.preprocessBoolEnvVariable(process.env.CEDALO_MC_DEVELOPMENT_MODE);
-const CEDALO_MC_OFFLINE = process.env.CEDALO_MC_MODE === 'offline';
+const CEDALO_MC_OFFLINE =
+    process.env.CEDALO_MC_MODE === 'offline' ||
+    String(process.env.CEDALO_MC_OFFLINE || '').toLowerCase() === 'true';
 const CEDALO_MC_ENABLE_FULL_LOG = utilityFunctions.preprocessBoolEnvVariable(process.env.CEDALO_MC_ENABLE_FULL_LOG);
 const CEDALO_MC_SHOW_FEEDBACK_FORM = utilityFunctions.preprocessBoolEnvVariable(
     process.env.CEDALO_MC_SHOW_FEEDBACK_FORM
@@ -102,7 +104,7 @@ function createLongTimeout(callback, delay) {
 }
 
 console.log(`Mosquitto Management Center version ${version.version || 'unknown'}`);
-console.log(`MMC is starting in ${process.env.CEDALO_MC_MODE === 'offline' ? 'offline' : 'online'} mode`);
+console.log(`MMC is starting in ${CEDALO_MC_OFFLINE ? 'offline' : 'online'} mode`);
 
 // const LicenseManager = require("../src/LicenseManager");
 const licenseMode = process.env['CEDALO_MC_LICENSE_MODE'];
@@ -1282,10 +1284,10 @@ const init = async (licenseContainer) => {
         }
     );
 
-    router.get('/*.png', express.static(path.join(__dirname, 'public')));
+    router.get(/.*\.png$/, express.static(path.join(__dirname, 'public')));
 
     router.get(
-        '/*',
+        /.*/,
         (request, response, next) => {
             const doRedirectOnFail = true;
             context.security.isLoggedIn(request, response, next, doRedirectOnFail);
@@ -1324,7 +1326,7 @@ const init = async (licenseContainer) => {
         }
     );
 
-    router.use('/api/*', (error, request, response, next) => {
+    router.use(/^\/api\/.*/, (error, request, response, next) => {
         if (error) {
             const errorObject = { code: error.code, message: error.message };
             if (error.longError) {

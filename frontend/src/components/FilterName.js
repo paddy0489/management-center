@@ -10,9 +10,9 @@
  ********************************************************************************/
 // import PropTypes from 'prop-types';
 import React from 'react';
-import IconSearch from '@material-ui/icons/Search';
-import InputAdornment from '@material-ui/core/InputAdornment';
-import Input from '@material-ui/core/Input';
+import IconSearch from '@mui/icons-material/Search';
+import InputAdornment from '@mui/material/InputAdornment';
+import Input from '@mui/material/Input';
 
 export default class FilterName extends React.Component {
     render() {
